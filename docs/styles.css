@@ -140,7 +140,7 @@ h1 span {
 }
 
 .dek {
-  max-width: 650px;
+  max-width: 570px;
   color: rgba(255, 255, 255, 0.82);
   font-size: clamp(1.18rem, 2vw, 1.55rem);
 }
@@ -189,13 +189,15 @@ h1 span {
 
 .hero-visual img {
   position: absolute;
-  right: 3vw;
-  top: 14vh;
-  width: min(34vw, 500px);
-  min-width: 320px;
-  border-radius: 4px;
+  right: 7vw;
+  top: 11vh;
+  width: min(28vw, 430px);
+  max-height: 78svh;
+  min-width: 300px;
+  border-radius: 8px;
+  object-fit: contain;
   box-shadow: var(--shadow);
-  transform: rotate(-2deg);
+  transform: rotate(1.2deg);
 }
 
 .orbit {
@@ -549,8 +551,10 @@ code {
   }
 
   .hero-visual img {
-    right: -80px;
-    width: 520px;
+    right: -96px;
+    top: 18vh;
+    width: 420px;
+    min-width: 340px;
   }
 
   .section-pad {
@@ -595,7 +599,7 @@ code {
   .hero-visual img {
     top: 20vh;
     right: -170px;
-    min-width: 430px;
+    min-width: 400px;
   }
 
   .framework-grid,
