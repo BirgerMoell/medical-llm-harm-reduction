@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this repository or its resources, please cite the published JMIR article."
+title: "Harm Reduction Strategies for Thoughtful Use of Large Language Models in the Medical Domain: Perspectives for Patients and Clinicians"
+authors:
+  - family-names: "Moell"
+    given-names: "Birger"
+  - family-names: "Sand Aronsson"
+    given-names: "Fredrik"
+doi: "10.2196/75849"
+url: "https://www.jmir.org/2025/1/e75849"
+preferred-citation:
+  type: article
+  title: "Harm Reduction Strategies for Thoughtful Use of Large Language Models in the Medical Domain: Perspectives for Patients and Clinicians"
+  authors:
+    - family-names: "Moell"
+      given-names: "Birger"
+    - family-names: "Sand Aronsson"
+      given-names: "Fredrik"
+  journal: "Journal of Medical Internet Research"
+  year: 2025
+  volume: 27
+  start: "e75849"
+  doi: "10.2196/75849"
